@@ -1,7 +1,7 @@
 
 ***
 
-# Tutorials - Orions Systems Introduction Level Tutorials
+# Orions Systems Introduction Level Tutorials
 
 **Tutorial 1**
 Orions Studio app and navigation
